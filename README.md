@@ -17,6 +17,11 @@
   <img src="https://img.shields.io/badge/режим-фриланс_/_вайбкодинг-ff7a45?style=flat-square" alt="Режим работы">
 </p>
 
+<p align="center">
+  <a href="https://t.me/dimas778899"><img src="https://img.shields.io/badge/Telegram-@dimas778899-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="mailto:oskar2023god@gmail.com"><img src="https://img.shields.io/badge/E--mail-oskar2023god@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+</p>
+
 ---
 
 ## 👋 Кто я
@@ -201,12 +206,10 @@ flowchart LR
 
 ## 📫 Связаться
 
-<!-- замените контакты на свои -->
-
 | Канал | Контакт |
 |---|---|
-| Telegram | `@username` |
-| E-mail | `you@example.com` |
+| Telegram | [@dimas778899](https://t.me/dimas778899) |
+| E-mail | [oskar2023god@gmail.com](mailto:oskar2023god@gmail.com) |
 | GitHub | [@nomad-vibe-coder](https://github.com/nomad-vibe-coder) |
 
 Открыт к проектам: MVP за вечер, CRM за недели, автоматизация отчётности, интеграции и деплой.
