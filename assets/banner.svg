@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Nomad Vibe Coder</title>
+  <desc id="bannerDesc">Баннер профиля: от вайбкодинга до CRM-систем</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b16"/>
+      <stop offset="50%" stop-color="#0d1730"/>
+      <stop offset="100%" stop-color="#070b16"/>
+    </linearGradient>
+
+    <radialGradient id="glowOrange" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff7a45" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#ff7a45" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#39d0d8" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#39d0d8" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff8a4c"/>
+      <stop offset="52%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#39d0d8"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect width="1200" height="360" fill="url(#grid)"/>
+  <circle cx="1010" cy="30" r="300" fill="url(#glowOrange)"/>
+  <circle cx="150" cy="350" r="260" fill="url(#glowCyan)"/>
+
+  <!-- верхняя плашка -->
+  <rect x="72" y="42" width="246" height="32" rx="16" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="90" y="63" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="12.5" font-weight="600" letter-spacing="2.2" fill="#9fb0cc">PUBLIC PROFILE · 2026</text>
+
+  <!-- заголовок -->
+  <text x="70" y="176" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="78" font-weight="800" letter-spacing="1" fill="#ffffff">NOMAD</text>
+  <text x="70" y="252" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="78" font-weight="800" letter-spacing="1" fill="url(#accent)">VIBE CODER</text>
+
+  <!-- подзаголовок -->
+  <text x="72" y="292" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="19" fill="#b6c4da">От идеи на салфетке — до CRM в продакшене.</text>
+  <text x="72" y="320" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+        font-size="14.5" fill="#6f819c">Node.js · Laravel · Vue 3 · PostgreSQL · Docker · тесты · документация</text>
+
+  <!-- панель канбана -->
+  <rect x="800" y="72" width="328" height="216" rx="18" fill="#0b1224" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M800 108 H1128" stroke="#ffffff" stroke-opacity="0.10"/>
+  <circle cx="822" cy="90" r="4.5" fill="#ff7a45"/>
+  <circle cx="840" cy="90" r="4.5" fill="#ffd166"/>
+  <circle cx="858" cy="90" r="4.5" fill="#39d0d8"/>
+  <text x="882" y="94" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace"
+        font-size="11.5" fill="#5f7291">crm.kanban</text>
+
+  <!-- колонка 1 -->
+  <rect x="818" y="124" width="88" height="6" rx="3" fill="#ff7a45" fill-opacity="0.85"/>
+  <rect x="818" y="140" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="828" y="149" width="46" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="818" y="172" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="828" y="181" width="58" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="818" y="204" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="828" y="213" width="38" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+
+  <!-- колонка 2 -->
+  <rect x="918" y="124" width="88" height="6" rx="3" fill="#ffd166" fill-opacity="0.85"/>
+  <rect x="918" y="140" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="928" y="149" width="52" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="918" y="172" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="928" y="181" width="34" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+
+  <!-- колонка 3 -->
+  <rect x="1018" y="124" width="88" height="6" rx="3" fill="#39d0d8" fill-opacity="0.85"/>
+  <rect x="1018" y="140" width="88" height="26" rx="8" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="1028" y="149" width="44" height="4" rx="2" fill="#ffffff" fill-opacity="0.22"/>
+  <rect x="1018" y="172" width="88" height="26" rx="8" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-dasharray="4 4"/>
+
+  <!-- нижняя линия -->
+  <rect x="0" y="356" width="1200" height="4" fill="url(#accent)" fill-opacity="0.9"/>
+</svg>

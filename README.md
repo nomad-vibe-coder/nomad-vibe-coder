@@ -196,7 +196,6 @@ flowchart LR
 | 🏗 CRM партнёров + партнёрская система | [stroy-platform](https://github.com/nomad-vibe-coder/stroy-platform) |
 | 🌐 Демо-витрина строительной платформы | [nomad-vibe-coder.github.io/stroy-platform](https://nomad-vibe-coder.github.io/stroy-platform/) |
 | ☁️ Рабочие деплои (Netlify) | [app.netlify.com/teams/dmitrii-p7mvuyu/projects](https://app.netlify.com/teams/dmitrii-p7mvuyu/projects) |
-| 📁 Архив работ и материалов | [Яндекс Диск](https://disk.yandex.ru/d/jbk_FNrJssCC1Q) |
 
 ---
 
