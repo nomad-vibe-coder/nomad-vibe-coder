@@ -67,11 +67,11 @@ flowchart LR
 | Слой | Чем работаю | Боевое применение |
 |---|---|---|
 | **Бэкенд** | Node.js на стандартной библиотеке (без `node_modules`), PHP 8.2 / Laravel 10 | ☕ `kofeini-avto`, 🏗 `stroy-platform` |
-| **Фронтенд** | Vanilla JS SPA без сборки; Vue 3 + Inertia.js + Tailwind CSS; статические лендинги | все проекты |
+| **Фронтенд** | Vanilla JS SPA без сборки; Vue 3 + Inertia.js + Tailwind CSS; статические лендинги | все проекты, 🏝 `ANEMOS` |
 | **Данные** | Файловая БД с отложенной записью; PostgreSQL 15 + миграции + сидеры | `kofeini-avto` / `stroy-platform` |
 | **Инфраструктура** | Docker Compose: nginx, php-fpm, postgres, redis, queue-worker, mailpit; Railway, Netlify | `stroy-platform`, деплои и лендинги |
 | **Доступы** | JWT + сессии, 5 ролей, middleware, policies, SQL-скоупы `visibleTo` | `stroy-platform` |
-| **Интеграции** | Telegram Bot API и Яндекс Формы — заявки с сайта; VK Bots API — запись в сообщениях сообщества | 🛞 `LEVEL`, 💬 салон красоты |
+| **Интеграции** | Telegram Bot API и Яндекс Формы — заявки с сайта; VK Bots API — запись в сообщениях сообщества; deep links квиз → бот | 🛞 `LEVEL`, 💬 салон красоты, 🏝 `ANEMOS` |
 | **Отчёты** | Свой генератор `.xlsx` (zip + xml) без сторонних библиотек, графики, дашборды | `kofeini-avto` |
 | **Качество** | PHPUnit, headless Chrome по CDP, смоук-тесты, чеклисты приёмки | все проекты |
 | **Процесс** | Вайбкодинг с ИИ-агентами: гипотеза → код → проверка → рефакторинг | каждый день |
@@ -187,6 +187,42 @@ flowchart LR
 
 ---
 
+### 🏝 ANEMOS — лендинг недвижимости: квиз, 4 калькулятора и автономный HTML
+
+Сайт агентства недвижимости на Северном Кипре: переезд «под ключ» — от билета до ВНЖ и садика для ребёнка. Задача была не «сделать красиво», а собрать воронку: квиз → персональный план → калькуляторы → заявка с карточкой лида для менеджера.
+
+**Стек:** автономный HTML без зависимостей · vanilla JS · свой сборщик на Node · GitHub Pages
+
+<img src="assets/anemos-preview.jpg" alt="ANEMOS — главный экран сайта" width="100%">
+
+| Что внутри | Детали |
+|---|---|
+| **Квиз-воронка** | 6 вопросов (цель, состав семьи, бюджет, локация, ВНЖ, сроки) → персональный план на 4 шага + сегмент лида |
+| **Калькуляторы** | 4 штуки: бюджет переезда, доходность аренды, ВНЖ «подхожу ли я», садик vs школа — с формулами и разбором цифр |
+| **Карточка лида** | сегмент, бюджет, локация, ВНЖ, срочность, UTM, consent, статус CRM — ровно как требует ТЗ (п. 6.6) |
+| **Юридика** | дисклеймеры по ВНЖ и доходности, обязательное согласие на обработку данных, политика в модальном окне |
+| **Сборка** | `build.mjs` инлайнит CSS, JS и 6 WebP-изображений в один файл: открывается двойным кликом из папки с кириллическим путём |
+| **Качество** | 38 автотестов в headless Chrome: квиз, калькуляторы, формы, вёрстка на 6 разрешениях, контраст ≥ 4,5:1 |
+
+Почему один файл, а не папка с ресурсами: Chrome не подгружает относительные `css/js/img` со страниц, которые лежат в папке с не-ASCII путём. Сборка решает эту проблему и заодно упрощает передачу: заказчик открывает файл без сервера.
+
+<details>
+<summary><b>Скриншот всей страницы</b></summary>
+
+<br>
+
+<img src="assets/anemos-full.jpg" alt="ANEMOS — страница целиком" width="100%">
+
+</details>
+
+<p>
+  <a href="https://github.com/nomad-vibe-coder/anemos-cyprus-landing"><img src="https://img.shields.io/badge/открыть_репозиторий-111827?style=for-the-badge&logo=github&logoColor=white" alt="Репозиторий"></a>
+  <a href="https://nomad-vibe-coder.github.io/anemos-cyprus-landing/"><img src="https://img.shields.io/badge/живой_сайт-0E9AA5?style=for-the-badge&logo=githubpages&logoColor=white" alt="Живой сайт"></a>
+  <a href="https://nomad-vibe-coder.github.io/nomad-vibe-coder/demo/"><img src="https://img.shields.io/badge/демо-ff7a45?style=for-the-badge&logo=githubpages&logoColor=white" alt="Демо"></a>
+</p>
+
+---
+
 ### 💬 Чат-бот ВКонтакте для салона красоты
 
 Салону нужен был приём записей там, где клиенты уже сидят — в сообщениях сообщества ВКонтакте. Не «перейдите на сайт и заполните форму», а сразу в диалоге.
@@ -207,12 +243,12 @@ flowchart LR
 
 | Метрика | Значение |
 |:---:|---|
-| **4** | проекта: лендинг с квизом, чат-бот ВК, система чеклистов, CRM |
-| **97** | автотестов суммарно (53 в `kofeini-avto`, 44 в `stroy-platform`) |
+| **5** | проектов: лендинг недвижимости, лендинг с квизом, чат-бот ВК, система чеклистов, CRM |
+| **135** | автотестов суммарно (53 в `kofeini-avto`, 44 в `stroy-platform`, 38 в `anemos-cyprus-landing`) |
 | **3** | канала приёма заявок: Telegram, Яндекс Формы, ВКонтакте |
 | **5** | ролей с разными правами в CRM |
 | **16** | таблиц в схеме БД строительной платформы |
-| **0** | внешних зависимостей в `kofeini-avto` |
+| **0** | внешних зависимостей в `kofeini-avto` и `anemos-cyprus-landing` |
 
 ---
 
@@ -248,6 +284,8 @@ flowchart LR
 | ☕ Система проверок для кофеен | [kofeini-avto](https://github.com/nomad-vibe-coder/kofeini-avto) |
 | 🏗 CRM партнёров + партнёрская система | [stroy-platform](https://github.com/nomad-vibe-coder/stroy-platform) |
 | 🌐 Демо-витрина строительной платформы | [nomad-vibe-coder.github.io/stroy-platform](https://nomad-vibe-coder.github.io/stroy-platform/) |
+| 🏝 Сайт недвижимости на Северном Кипре: квиз и 4 калькулятора | [nomad-vibe-coder.github.io/anemos-cyprus-landing](https://nomad-vibe-coder.github.io/anemos-cyprus-landing/) |
+| 🎛 Интерактивное демо того же сайта (в этом репозитории) | [nomad-vibe-coder.github.io/nomad-vibe-coder/demo](https://nomad-vibe-coder.github.io/nomad-vibe-coder/demo/) |
 | ☁️ Все проекты на Netlify | [app.netlify.com/teams/dmitrii-p7mvuyu/projects](https://app.netlify.com/teams/dmitrii-p7mvuyu/projects) |
 
 ---
